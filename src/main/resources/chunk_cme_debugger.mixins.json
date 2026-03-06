@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"priority": 1000,
+	"package": "dev.xkmc.chunk_cme_debugger.mixin",
+	"compatibilityLevel": "JAVA_16",
+	"refmap": "chunk_cme_debugger.refmap.json",
+	"mixins": [
+		"EntitySectionMixin",
+		"PersistentEntitySectionManagerMixin"
+	],
+	"client": [
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"minVersion": "0.8"
+}

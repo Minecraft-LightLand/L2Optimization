@@ -1,7 +1,7 @@
 @MethodsReturnNonnullByDefault
 @ParametersAreNonnullByDefault
 
-package dev.xkmc.l2optimization.init;
+package dev.xkmc.chunk_cme_debugger.init;
 
 import net.minecraft.MethodsReturnNonnullByDefault;
 
